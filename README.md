@@ -29,7 +29,7 @@ hexdump -C, not visual render.
 - **opensourcecobol4j** — security audit (15 findings), PRs #917–#921 pending upstream review; four fixes ported by the maintainer into Hagane COBOL 2.0.0 (#61 ports the null-byte check only) — [CHANGELOG](https://github.com/yutaro-sakamoto/Hagane-COBOL/blob/main/CHANGELOG.md)
 - **Hagane COBOL** — SARIF 2.1.0 diagnostics for the `cobj` compiler: proposed and designed in [#131](https://github.com/yutaro-sakamoto/Hagane-COBOL/issues/131), implemented in [#133](https://github.com/yutaro-sakamoto/Hagane-COBOL/pull/133); headline feature of the 3.0.0 release, plus [SECURITY.md](https://github.com/yutaro-sakamoto/Hagane-COBOL/pull/130) — [v3.0.0 release notes](https://github.com/yutaro-sakamoto/Hagane-COBOL/releases/tag/v3.0.0)
 - **Raspberry Pi Linux** — resource leak and stack overflow in vc04_services (VTR-RPi-001, VTR-RPi-002) — resolved in [PR #7576](https://github.com/raspberrypi/linux/pull/7576)
-- **generic-ecies** — SharedInfo/1,2 analysis per SEC 1 v2.0 §5.1.3 — [Issue #2](https://github.com/LFDT-Lockness/generic-ecies/issues/2), PR in preparation
+- **generic-ecies** — SharedInfo1/SharedInfo2 support per SEC 1 v2.0 §5.1.3 — [Issue #2](https://github.com/LFDT-Lockness/generic-ecies/issues/2), [PR #38](https://github.com/LFDT-Lockness/generic-ecies/pull/38) pending review
 - **Tailscale** — FreeBSD port version representation divergence — [Issue #18136](https://github.com/tailscale/tailscale/issues/18136)
 - **Tailscale** — Parrot OS Echo misdetected as debian bullseye in install.sh — [Issue #20960](https://github.com/tailscale/tailscale/issues/20960)
 
