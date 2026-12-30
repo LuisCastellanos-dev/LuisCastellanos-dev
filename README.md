@@ -24,7 +24,7 @@ hexdump -C, not visual render.
 
 - **FreeBSD** — crp/mbuf/refcount leak fix in `sys/net/if_ovpn.c` — [rGa841961da752](https://cgit.freebsd.org/src/commit/?id=rGa841961da752) — merged by kp (Kristof Provost)
 - **FreeBSD** — `MPASS(hlen <= sizeof(dst.sa_data))` assertion in `sys/net/bpf_ifnet.c` — [rG599c3d7d7ae5](https://cgit.freebsd.org/src/commit/?id=rG599c3d7d7ae5) — committed by glebius
-- **RustCrypto/crypto-bigint** — documentation clarification for `xgcd_vartime` delegation — [PR #1333](https://github.com/RustCrypto/crypto-bigint/pull/1333)
+- **RustCrypto/crypto-bigint** — documentation clarification for `xgcd_vartime` delegation — [PR #1333](https://github.com/RustCrypto/crypto-bigint/pull/1333) pending review
 - **IBM/Bank-of-Z** — copy-paste defect in ABND-TIME seconds field across 23 CICS programs — [PR #210 merged](https://github.com/IBM/Bank-of-Z/pull/210), closes [Issue #205](https://github.com/IBM/Bank-of-Z/issues/205)
 - **opensourcecobol4j** — security audit (15 findings), PRs #917–#921 pending upstream review; four fixes ported by the maintainer into Hagane COBOL 2.0.0 (#61 ports the null-byte check only) — [CHANGELOG](https://github.com/yutaro-sakamoto/Hagane-COBOL/blob/main/CHANGELOG.md)
 - **Hagane COBOL** — SARIF 2.1.0 diagnostics for the `cobj` compiler: proposed and designed in [#131](https://github.com/yutaro-sakamoto/Hagane-COBOL/issues/131), implemented in [#133](https://github.com/yutaro-sakamoto/Hagane-COBOL/pull/133); headline feature of the 3.0.0 release, plus [SECURITY.md](https://github.com/yutaro-sakamoto/Hagane-COBOL/pull/130) — [v3.0.0 release notes](https://github.com/yutaro-sakamoto/Hagane-COBOL/releases/tag/v3.0.0)
